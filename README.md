@@ -58,4 +58,4 @@ Images with the wrong size or out-of-range values return a 422 error.
 
 ## License
 
-MIT
+[Mian Basam Ahmad License](LICENSE): free to use and modify with credit
